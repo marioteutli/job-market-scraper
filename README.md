@@ -14,17 +14,18 @@ A Python data pipeline that collects and analyzes tech job postings across Briti
 
 ## Usage
 1. Clone the repository:
-   ```
-   git clone [https://github.com/marioteutli/job-market-scraper.git](https://github.com/marioteutli/job-market-scraper.git)
+   ```bash
+   git clone https://github.com/marioteutli/job-market-scraper.git
    cd job-market-scraper
+   ```
 
- 
-Install dependencies: 
- ```
-  pip install pandas python-jobspy
+2. Install dependencies:
+   ```bash
+   pip install pandas python-jobspy
    ```
-   
-  Run the scraper and analyzer:
-   ```
-  python scraper.py
+
+3. Run the scraper and analyzer:
+   ```bash
+   python scraper.py
+   python analizar_skills.py
    ```
